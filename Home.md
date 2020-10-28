@@ -1,0 +1,26 @@
+# menulib Wiki :
+
+menulib is a library for ti83 premium CE edition Python calculator.
+
+## How to install :
+
+First of all you need the python app on ti83 version 3.4.0 with the ti_system in it.
+
+After you can download the precompiled .8xv file and put it on your TI83 with [TI Connect](https://education.ti.com/en/products/computer-software/ti-connect-ce-sw) or [TILP](https://www.ticalc.org/archives/files/fileinfo/374/37481.html).
+
+Also you can get the source code from the source branch [here](https://github.com/Guillaume-favier/ti83python-menulib/tree/source) to get a look into the code.
+
+## How to use it :
+You just have to import the MENU script like that : 
+```python
+from MENU import menu
+```
+and you can call like this :
+
+```python
+menu( [list], <curs>, <title> )
+```
+Were :
+* `list` is the list of all options can be displayed
+* `curs` the place where the cursor is displayed at start (is 0 at default)
+* `title` is a text thatwill be displayed on the top if the menu if you want to disable it put it on `False` (is False at default)
